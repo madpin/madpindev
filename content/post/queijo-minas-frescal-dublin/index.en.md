@@ -6,8 +6,8 @@ draft: false
 showtoc: true
 translationKey: queijo-minas-frescal-dublin
 title: Queijo Minas Frescal, From Dublin Milk
-subtitle: Brazil's everyday white cheese, planned out for an Irish supermarket and a Dublin kitchen — before I have made a single one
-description: How to make queijo minas frescal in Dublin, from which Irish milk actually sets to where to buy rennet, calcium chloride and muslin, with two ADHD-friendly recipe grids, a no-rennet fallback, and the goiabada to eat it with.
+subtitle: Brazil's everyday white cheese, with the temperatures, the doses and the mould worked out — before I have made a single one
+description: How to make queijo minas frescal in Dublin with a 1.2 L mould and a 30 ml rennet kit, with the temperature at every stage (38 °C set), doses per litre, a no-press drain, two ADHD-friendly recipe grids and the goiabada to eat it with.
 date: 2026-12-08
 lastmod: 2026-12-08
 slug: queijo-minas-frescal-dublin
@@ -20,182 +20,217 @@ tags: [recipe, cheese, queijo-minas, fresh-cheese, dublin, want-to-try, adhd]
 
 I can buy goiabada in Dublin. I can buy pão de queijo, frozen, in three different shops. What I cannot buy is the other half of Romeu e Julieta: a plain, white, slightly acidic fresh cheese that slices clean and tastes of milk.
 
-Queijo minas frescal is not fancy. In Brazil it is the cheese in the fridge on a Tuesday — mild, wet, a little rubbery at the edge, sold in a vacuum pack swimming in its own whey. Here the closest thing is a €4 mozzarella that tastes of nothing, or a ricotta that falls apart under a knife.
+So I bought the two things that turn a plan into a Tuesday. A **1.2 L mould with a follower plate**, and a **30 ml liquid rennet kit** with calcium chloride and starter cultures. Both are in stock and on the way. Neither has touched milk yet.
 
-So this is the plan for making it from Irish milk. I have not made it yet. What follows is research, a shopping list with today's prices, and the two grids I will cook from — not a report of a batch that does not exist.
+This is the version I will actually cook from: the temperature at every stage, the doses for the size of mould that is now on my counter, and the one place where the kit's paperwork does not tell you enough.
 
 > [!NOTE]
-> **Status: planned, not yet made.** The method comes from standard fresh-cheese practice (rennet-set, 32–34 °C, cut, drain, light press) checked against home cheesemaking references; the rennet, calcium chloride, muslin, mould, thermometer and goiabada prices were read off live listings on **8 December 2026**. There is no "mine came out perfect" line anywhere below, because mine does not exist yet. The last section is where the results go.
+> **Status: equipped, not yet made.** The method, temperatures, cut size and salting schedule are Embrapa's published method for queijo minas frescal (*Comunicado Técnico 125*, Embrapa Amazônia Oriental), scaled down from 100 L to a **7 L** kitchen batch using its own per-litre constants. Rennet strength and mould dimensions are from the live amazon.ie listings, read on **8 December 2026**. There is no "mine came out perfect" line anywhere in this post, because mine does not exist yet.
 
 ## 🧀 Recipe at a Glance
 
 | | |
 | --- | --- |
-| Active time | **45 minutes** |
-| Setting the curd | **45–60 minutes**, hands-off |
-| Draining and pressing | **4–5 hours**, in the fridge |
-| Chill before slicing | **12 hours** |
-| Total time | **About 2 days** (Active: 45 min \| Hands-off: ~18 h) |
-| Yield | **600–700 g** from **4 L** of milk |
-| Difficulty | **Low** — one pot, one thermometer, one knife |
-| Cost of the first batch | **~€56** in kit (lasts ~50 batches), then **~€2.50** per cheese |
-| Best served with | Goiabada, thick slices, **1:1** |
+| Active time | **55 minutes** |
+| Coagulation | **40 minutes**, hands-off, at **38 °C** |
+| Cutting and stirring | **18 minutes** |
+| Draining and turning | **1 hour 30 minutes**, at room temperature |
+| Chill before slicing | **12 hours** at **5 °C** |
+| Total time | **About 1 day** (Active: 55 min \| Hands-off: ~1 h 15 + overnight) |
+| Batch size | **7 L** of milk — the size that fills a 1.2 L mould |
+| Yield | **~1 kg**, one disc **150 mm** across and **54 mm** deep |
+| Difficulty | **Medium-low** — the only skill is cutting straight |
+| Pressing | **None.** Minas frescal drains by gravity |
 
-## 🛒 What to Buy in Dublin
+## 🌡️ Temperatures, Stage by Stage
 
-The ingredient table is the shopping list. The "what it does" column is the part that stops you having to remember why you are doing any of this halfway through.
+This is the table that decides whether you get cheese or 7 litres of warm milk. Everything else is patience.
 
-| Ingredient | Quantity | What it does |
+| Stage | Target | Why it matters | How to hit it |
+| --- | --- | --- | --- |
+| Milk before rennet | **38 °C** | Both the rennet and the mesophilic culture work here; cooler and the set crawls | Lid on, low flame, thermometer in the pot from the start |
+| Coagulation hold | **38 °C**, drifting to **35–36 °C** | Falling is normal; *rising* rubberises the curd | Heat off, towel over the pot in a cold kitchen |
+| Cut and stir | **36–38 °C** | Warm curd releases whey; cold curd just sits there | Back on the lowest flame if it drops under 35 °C |
+| Draining | **18–22 °C**, room | The cheese sets its shape here, not in the fridge | Counter, out of the sun |
+| Chill | **5 °C** | Stops the culture before it turns the cheese sour | Bottom shelf, wrapped |
+| Serving | **18–20 °C** | Cold hides the aroma, and the goiabada then tastes sweeter than the cheese | Out of the fridge 20 min before |
+
+Two rules about the thermometer. **Read it in the milk, not in the steam.** And **never add rennet above 40 °C** — the enzyme denatures and the pot will not set, no matter how long you wait.
+
+## 📦 The Kit, Read Properly
+
+The listing for the rennet kit says *"sufficient for 150–500 litres of milk"*. That is marketing, and it is off by a factor of four.
+
+The rennet is **1:18 000, 215 IMCU, 30 ml**. Embrapa's dose for this cheese is **0.7 ml per litre**, which puts the bottle at **43 L of milk** — about **six batches** of the size I am making. Plan for six cheeses, not five hundred.
+
+| What is in the box | Amount | What it covers here |
 | --- | --- | --- |
-| Whole milk, **3.5% fat**, fresh | **4 L** | Fat and protein — the whole cheese comes from here |
-| Mesophilic culture, or cultured buttermilk | **100 ml** buttermilk, or 1 sachet | Turns lactose into lactic acid; gives the fresh tang |
-| Liquid rennet | **1 ml** (¼ tsp) | Chymosin cuts the protein so the milk sets into curd |
-| Calcium chloride, 30% solution | **1.25 ml** (optional) | Puts back the calcium pasteurisation removes |
-| Fine sea salt | **10 g** | Flavour, whey release, shelf life |
-| Bottled or filtered water | **50 ml** | Dilutes the rennet — tap chlorine kills it |
-| Lemon juice or white vinegar | **60 ml** / **45 ml** | The acid-set fallback, no rennet needed |
+| Liquid calf rennet | **30 ml** | **43 L** of milk, **6 batches** at 0.7 ml/L |
+| Calcium chloride | powder, weight unstated | **1.4 g** per batch — enough for years |
+| Starter cultures | sachets, **coverage not stated** | The one real unknown, below |
 
-Then the equipment and the specialty bits. Everything here was in stock on **8 December 2026**:
+**The culture is the hole in the paperwork.** Embrapa's dose is **10 ml of liquid culture per litre**, which is **70 ml** for this batch. But a dried sachet states its coverage in litres of milk, not millilitres of liquid, and this kit does not print that number on the listing.
 
-| Item | Price | Where |
-| --- | --- | --- |
-| Cheese-making kit: rennet, calcium chloride, cultures | **€29.26** | [amazon.ie](https://www.amazon.ie/dp/B0C6TLD3T6) — €5.99 delivery |
-| Rennet alone, 50 ml (vegan) | **€16.90** | [amazon.ie](https://www.amazon.ie/dp/B0BJKRLJ7H) — €5.99 delivery |
-| Calcium chloride, 100 g | **€8.84** | [amazon.ie](https://www.amazon.ie/dp/B01B6CPNGG) — free delivery |
-| Muslin, 6 cloths 50 × 50 cm | **€6.99** | [amazon.ie](https://www.amazon.ie/dp/B0GG48FD5S) |
-| Cheese mould, 500 g, 12 × 12 × 6 cm | **€7.50** | [amazon.ie](https://www.amazon.ie/dp/B01B802O18) — free delivery |
-| Instant-read thermometer | **€20.00** | [amazon.ie](https://www.amazon.ie/dp/B01685ZNN4) |
-| Goiabada cascão, 400 g | **€7.99** | [amazon.ie](https://www.amazon.ie/dp/B01B57RJNM) — free delivery |
+So the plan, until I have run it once:
 
-Buy the **kit**, not the pieces. Rennet plus calcium chloride bought separately is **€25.74**; the kit is **€29.26** and adds starter cultures. The 50 ml bottle of rennet is good for about **50 batches**.
+- **If the sachet states its coverage** — say *for 50 L* — take **one seventh** of it for a 7 L batch.
+- **If it does not** — start with **a quarter** of one sachet, ripen **30 minutes at 38 °C**, and judge by taste and set time. Sour curd or a set under 25 minutes means halve it next time.
+- **If you want a known quantity instead** — **100 ml of cultured buttermilk** per 7 L is a mesophilic culture with a dose you can trust, and it is in every Irish supermarket.
 
-You can skip the mould. A colander lined with a cloth does the same job and gives you a rougher, more rustic disc. You can skip the thermometer right up until the moment the milk is at the wrong temperature and you cannot tell — which is the failure mode this recipe punishes hardest. **Do not skip the thermometer.**
+Culture is the one ingredient where being wrong is unpleasant rather than fatal: too much gives a sour, crumbly cheese, too little gives a bland one that sets slowly.
+
+## 🥄 Doses Per Batch
+
+Embrapa's per-litre constants: **culture 10 ml/L, calcium chloride 0.2 g/L, rennet 0.7 ml/L.** Scale from those and any pot size works.
+
+| Milk | Culture (liquid) | Calcium chloride | Rennet | Salt, per face | Yield |
+| --- | --- | --- | --- | --- | --- |
+| **4 L** | 40 ml | 0.8 g | 2.8 ml | 15 g | **~570 g** |
+| **7 L** | 70 ml | 1.4 g | 4.9 ml | 15 g | **~1 kg** |
+| **10 L** | 100 ml | 2.0 g | 7.0 ml | 15 g | **~1.4 kg** |
+
+Yield is **7 L of cow milk per kg of cheese**, which is why the 7 L batch exists: it is the smallest batch that fills a 1.2 L mould to a sensible depth. A 4 L batch makes a disc only **31 mm** deep — legal, but it dries out faster.
 
 ## 🥛 The Milk Problem
 
 Irish supermarket milk is pasteurised, homogenised, and — if you grab the wrong carton — UHT. Two of those three are a problem.
 
-**UHT milk will not set.** The heat treatment denatures the whey proteins so aggressively that rennet has nothing to work on, and you end up with warm milk and a bad mood. The cartons to avoid are the long-life ones on the ambient shelf; the ones you want are in the chiller, dated a week out.
+**UHT milk will not set.** The heat treatment denatures the whey proteins so aggressively that rennet has nothing to work on. Avoid the long-life cartons on the ambient shelf; buy from the chiller, dated a week out.
 
-**Homogenisation weakens the curd.** Blasting the fat globules into tiny particles means the cream no longer rises and the protein network forms a looser gel. This is exactly what calcium chloride is for: it restores the calcium ions that pasteurisation bound up, and the curd firms up enough to cut cleanly. On non-homogenised milk you can skip it; on Irish supermarket milk, use it.
+**Homogenisation weakens the curd.** Blasting the fat globules into tiny particles gives a looser protein network, and the curd tears when you cut it. Calcium chloride restores the calcium ions that pasteurisation bound up — **1.4 g** for 7 L, not a pinch.
 
-**Dublin tap water is chlorinated.** Chlorine oxidises rennet on contact, and a teaspoon of Dublin tap water in your diluted rennet is enough to slow the set to a standstill. Use bottled or filtered water for the 50 ml, and it stops being a mystery.
+**Dublin tap water is chlorinated.** Chlorine oxidises rennet on contact. Dissolve the rennet in **50 ml of bottled or filtered water**, always, and this failure mode disappears.
 
-The milk to buy: any supermarket **whole milk, 3.5% fat**, from the chiller. Tesco, Aldi, Lidl, Dunnes and Avonmore all work. Semi-skimmed works but gives a drier, rubberier cheese, because you have just removed most of what made it soft.
+Buy any **whole milk, 3.5% fat**, from the chiller. Tesco, Aldi, Lidl, Dunnes and Avonmore all work.
 
-## 🍶 The Rennet Set
+## 🍶 The Vat
 
-This is the method that produces actual queijo minas frescal: a soft, moist, mildly acidic cheese. Read the grid left to right — each ingredient's path through the pot — or top to bottom, as a timeline.
+Read the grid left to right — each ingredient's path through the pot — or top to bottom, as a timeline.
 
 {{< recipe-grid >}}
-caption: "Stovetop to set curd — one pot, about 1 hour 20 minutes, most of it waiting"
+caption: "7 L to set curd — one pot, 38 °C, about 1 hour 15 minutes"
 before:
-  - "Sterilise the pot, spoon and cloth with boiling water, then let them cool"
-  - "Put the thermometer in the pot before the milk goes in"
+  - "Sterilise pot, spoon, knife and cloth with boiling water, then cool"
+  - "Clip the thermometer in before the milk goes in"
 ingredients:
-  - "4 L whole milk, 3.5% fat, fresh not UHT"
-  - "100 ml cultured buttermilk, or 1 sachet mesophilic culture"
-  - "1 ml liquid rennet, diluted in 50 ml bottled water"
-  - "1.25 ml calcium chloride 30%, optional, in the same water"
+  - "7 L whole milk, 3.5% fat, fresh not UHT"
+  - "70 ml mesophilic culture — or ¼ sachet, or 100 ml buttermilk"
+  - "1.4 g calcium chloride, dissolved in 50 ml bottled water"
+  - "4.9 ml liquid rennet, in the same water"
 steps:
   - col: 1
     from: 1
     to: 1
-    label: "warm gently, stirring so it does not catch, to 32–34 °C"
-    time: "8–10 min"
+    label: "warm gently, stirring, to 38 °C — not one degree more"
+    time: "12–15 min"
   - col: 2
     from: 1
     to: 2
-    label: "stir the buttermilk through, lid on, leave to acidify"
+    label: "stir the culture in, lid on, hold the temperature"
     time: "30 min"
   - col: 3
     from: 1
     to: 4
-    label: "pour in the rennet water, stir 30 sec, then leave completely still"
-    time: "45–60 min"
+    label: "calcium first, then rennet, stir 30 sec, then stillness"
+    time: "40 min"
 after:
-  - "Done-cue: a clean break — slide the knife in and the curd parts around it instead of sticking"
-  - "If it is still liquid at 60 min, wait 15 more; if it is still liquid at 90, the rennet or the water is the problem"
+  - "Clean-break cue: the back of the hand on the curd lifts it off the wall in one sheet"
+  - "Four fingers pushed in leave a split with sharp edges — that is the set"
+  - "Still liquid at 50 min? Wait 15 more. Still liquid at 75? Dead rennet, or tap water"
 {{< /recipe-grid >}}
 
 {{< recipe-grid >}}
-caption: "Drain and shape — 20 minutes of work, then the fridge takes over"
+caption: "Cut, stir, drain, salt — 25 minutes of hands, 1 hour 30 of waiting"
 before:
-  - "Line the mould or colander with damp muslin, over a bowl to catch the whey"
+  - "Line the mould with damp muslin — check it has drainage holes first"
+  - "Set the mould on a rack over a bowl, in a room at 18–22 °C"
 ingredients:
   - "The set curd, still in the pot"
-  - "10 g fine sea salt"
-  - "500 g weight — a jar of honey or a tin of tomatoes"
+  - "30 g fine sea salt — 15 g per face"
 steps:
   - col: 1
     from: 1
     to: 1
-    label: "cut 2 cm cubes, top to bottom then across, and rest"
-    time: "10 min"
+    label: "cut 1.2–1.5 cm cubes, vertical then horizontal, then rest"
+    time: "5 + 5 min"
   - col: 2
     from: 1
-    to: 3
-    label: "ladle in gently, fold the cloth over, press with your palm"
-    time: "5 min"
+    to: 2
+    label: "stir 3 min, rest 3 min — three rounds at 36–38 °C"
+    time: "18 min"
   - col: 3
     from: 1
-    to: 3
-    label: "salt the top, add the weight, into the fridge"
-    time: "4–5 h"
+    to: 2
+    label: "ladle in, fold the cloth, no weight — turn and salt at 30 min and 1 h"
+    time: "1 h 30"
 after:
-  - "Unmould, wrap, and chill 12 h — slicing it warm gives you cheese soup"
-  - "Keep the whey: it goes into bread dough and into the brine"
+  - "Do not press. Gravity is the whole press for this cheese"
+  - "The follower plate stays in the drawer — it is for gouda, cheddar and paneer"
 {{< /recipe-grid >}}
 
 ## 🥣 Method
 
 ### 1. Sterilise everything
 
-Pour boiling water through the pot, the spoon, the knife and the cloth. **1 minute**, then let them cool.
+Boiling water through the pot, spoon, knife and cloth. **1 minute**, then cool.
 
-### 2. Warm **4 L of milk** to 32–34 °C
+### 2. Warm **7 L of milk** to **38 °C**
 
-Low heat, stirring, thermometer in. Timer: *milk warming*, **8–10 min**. Cue: warm to the touch, no steam rising.
+Low heat, stirring so it does not catch. Timer: *heating*, **12–15 min**. Cue: 38 on the dial, no steam.
 
-### 3. Stir in **100 ml buttermilk**
+### 3. Stir in the culture and hold **30 minutes**
 
-Lid on, heat off. Timer: *acidification*, **30 min**. Cue: the milk smells faintly sour, like yoghurt.
+**70 ml** liquid culture, or the sachet fraction, or **100 ml** buttermilk. Lid on, heat off. Timer: *ripening*, **30 min**. Cue: still 38 °C, faintly sour smell.
 
-### 4. Dilute **1 ml of rennet** in **50 ml bottled water**
+### 4. Dissolve **1.4 g calcium chloride** in **50 ml bottled water**
 
-Add the **1.25 ml calcium chloride** to the same glass. Stir once. Never put rennet straight into the pot.
+Stir until no grit is left, then add **4.9 ml of rennet** to the same glass.
 
-### 5. Pour it in and stir for **30 seconds**
+### 5. Calcium first, then rennet, stir **30 seconds**
 
-Slow circles, then stop. Put the lid on and do not touch the pot again.
+Slow circles, then stop. Lid on, towel over the pot, and do not touch it.
 
-### 6. Wait **45–60 minutes**
+### 6. Coagulate **40 minutes**
 
-Timer: *setting*, **45 min**. Cue: a clean break — the curd parts around a knife instead of clinging to it.
+Timer: *coagulation*, **40 min**. Cue: clean break, sharp-edged split under four fingers. It may fall to **35–36 °C** — that is fine.
 
-### 7. Cut the curd into **2 cm cubes**
+### 7. Cut into **1.2–1.5 cm cubes**
 
-Vertical cuts one way, then the other, then run the knife under at an angle. Work slowly; you are not chopping.
+Vertical one way, then the other, then under at an angle. Timer: *cutting*, **5 min**. Cue: cubes the size of a caramel sweet.
 
-### 8. Rest **10 minutes**
+### 8. Rest **5 minutes**, then stir and rest in rounds
 
-Timer: *whey release*, **10 min**. Cue: yellow-green whey pooling in the cuts. While you wait: rinse the thermometer.
+Timer: *whey release*. Stir **3 min**, rest **3 min**, three times — **18 min** total. Hold **36–38 °C**.
 
-### 9. Ladle the curd into the cloth
+### 9. Ladle into the muslin-lined mould
 
-Gentle spoonfuls, not a pour. Fold the cloth over and press with your palm to level it.
+Gentle spoonfuls. Fold the cloth over the top. **No weight.** Mould on a rack, over a bowl.
 
-### 10. Salt with **10 g** and weigh it down
+### 10. Turn and salt at **30 minutes**
 
-Sprinkle the salt over the top, add the **500 g** weight, into the fridge. Timer: *pressing*, **4–5 h**.
+Flip the cheese in its mould, salt the exposed face with **15 g**. Timer: *first turn*, **30 min**.
 
-### 11. Chill **12 hours** before slicing
+### 11. Turn and salt again at the **1 hour** mark
 
-Unmould, wrap in paper or cling film, back in the fridge. Timer: *rest*, **12 h**. This is what turns it from warm curd into cheese.
+Flip, salt the second face with **15 g**. Timer: *second turn*, **1 h** after the first.
+
+### 12. Chill **12 hours** at **5 °C**
+
+Out of the mould, wrapped, bottom shelf. Timer: *rest*, **12 h**. Then it is cheese.
+
+## 🧱 The Mould You Bought
+
+It is an Edam-style form: **150 mm** across the top, **135 mm** at the base, **65 mm** tall, with a **100 mm** follower. Usable volume works out at about **1 L**, so a **7 L** batch lands as a disc **54 mm** deep — filling the mould without spilling over the rim.
+
+Two things about it.
+
+**The follower is not for this cheese.** Queijo minas frescal is never pressed. Embrapa's method drains it by gravity, turns it twice and salts the faces. Pressing gives a dry, tight cheese closer to paneer. Keep the plate for gouda, cheddar, or whatever you make next.
+
+**Check it for holes before you trust it.** A mould with drainage holes drains the curd and gives the classic ridged edge. A mould without them is a bucket: line it with muslin regardless, and stand it inside a colander so the whey has somewhere to go.
 
 ## 🍋 The No-Rennet Fallback
 
-If the delivery is a week away, or you just want cheese tonight, acid does the same job by a different route. Heat the milk much hotter, add lemon, and the protein coagulates on contact.
+Worth having for the night the rennet turns out dead. Acid does the job at a much higher temperature.
 
 {{< recipe-grid >}}
 caption: "Acid set — one pot, forty minutes, a firmer and squeakier cheese"
@@ -226,74 +261,72 @@ after:
   - "Result: firmer, squeakier, closer to paneer than to minas frescal"
 {{< /recipe-grid >}}
 
-> [!TIP]
-> The acid version is the one that works with **no shopping at all** — lemon and milk from any supermarket. Make it this week, and you will already know how the draining feels before the rennet arrives.
-
 ## 🔬 Why It Works
 
-**Rennet is a pair of molecular scissors.** Its active enzyme, chymosin, snips one specific bond in κ-casein, the protein bristling out of the casein micelle like a hairy shell. Cut the hairs and the micelles stop repelling each other, clump, and form a gel. The calcium in the milk then bridges the clumps into a network strong enough to cut.
+**Rennet is a pair of molecular scissors.** Chymosin snips one specific bond in κ-casein, the protein bristling out of the casein micelle like a hairy shell. Cut the hairs and the micelles stop repelling each other, clump, and gel. Calcium then bridges the clumps into a network strong enough to cut.
 
-**Calcium chloride is calcium, restored.** Pasteurisation converts soluble calcium into insoluble calcium phosphate. Adding CaCl₂ pushes the balance back, and a curd with enough calcium sets faster and drains firmer. Too much and you taste it — metallic and bitter — which is why the dose is **1.25 ml**, not a splash.
+**38 °C is the culture's working temperature, not the rennet's.** Rennet would still act at 20 °C given an hour. The mesophilic bacteria that make the cheese taste like cheese work fastest between 30 and 38 °C, and 38 °C is the compromise Embrapa uses to do both in one hold.
 
-**Acid and rennet do different things.** Lactic acid from the culture lowers the pH, which makes the curd release whey more readily and gives the cheese its tang. Lemon juice drops the pH far and fast, which coagulates at high heat into a dense, rubbery curd. Same milk, two different cheeses.
+**Calcium chloride is calcium, restored.** Pasteurisation converts soluble calcium into insoluble phosphate. Adding **0.2 g/L** pushes the balance back, and a curd with enough calcium sets faster and drains firmer without tearing at the knife.
 
-**Salting is not just seasoning.** Salt pulls water out of the curd by osmosis, tightens the surface, and slows the bacteria that would otherwise turn the cheese sour in two days. **1%** salt by weight is the line between "seasoned" and "brine".
+**Salting is a drying step.** **15 g** per face pulls whey out by osmosis, tightens the surface, and slows the bacteria that would turn the cheese sour in two days. Salt on the faces, not stirred through the curd — that is what gives the fresh cheese its pale rind.
 
-**The press is a whey decision, not a shape decision.** More weight means more whey gone, which means a drier cheese. Minas frescal is barely pressed — **500 g** on a whole cheese — because the moisture is the point.
+**No press is a decision about moisture.** Minas frescal is a high-moisture cheese. Weight pushes out the whey that makes it soft, so the method uses time and turning instead. If your cheese crumbles, you pressed it.
 
 ## 🧯 Troubleshooting
 
 | Problem | Likely cause | Rescue plan |
 | --- | --- | --- |
-| Milk never sets | Rennet expired, water chlorinated, or the milk was UHT | Warm to **35 °C**, add **1 ml more rennet**, wait **30 min**; if still liquid, start over with chiller milk |
-| Curd sets in 10 minutes, hard and lumpy | Too much rennet, or the pot was too warm | Cut anyway, drain fast, eat it young — it will be rubbery but fine |
-| Soft, sloppy curd that will not drain | Homogenised milk without calcium chloride | Drain **4 h** instead of 30 min, and add CaCl₂ next time |
-| Cheese tastes sour after two days | Culture over-ripened, or too little salt | Cut the acidification step to **15 min**; salt to **1.2%** |
-| Dry, crumbly, squeaky | Pressed too hard or drained too long | **500 g** max, **4 h** max, and stop ladling the whey back in |
-| Whey everywhere, kitchen hostage situation | The cloth slipped off the bowl | Set the colander inside a bigger pot before you start |
+| Milk never sets | Dead rennet, chlorinated water, or UHT milk | Warm to **40 °C** max, add **2 ml more** rennet, wait **30 min**; still liquid — restart with chiller milk |
+| Set in under 15 minutes, rubbery curd | Rennet overdose | Cut at once, stir gently, expect a firmer cheese; halve the dose next time |
+| Curd tears when you cut it | No calcium chloride, or homogenised milk | Add the **1.4 g**; stir slower; accept a rougher cut |
+| Sour, crumbly, grainy cheese | Culture over-ripened — long ripening or a slow set | Ripen **20 min**, not 30; halve the culture next time |
+| Sloppy cheese that will not firm up | Cubes too big, or no stirring | **1.2 cm** cubes and the full 3 × 3 min stir schedule |
+| Cheese stuck to the cloth | Curd ladled hot into dry muslin | Wet the cloth, and rest the curd **5 min** before ladling |
+| Bitter after four days | Microbial rennet held too long | Eat it fresh; this dose is built for a 7-day life |
 
 ## 🍯 Romeu e Julieta
 
 ![Slices of dark red goiabada and white queijo minas on a paper plate](romeu.jpg)
 
-The pairing is not a dessert invention, it is a national reflex: **1 cm** of white cheese, **1 cm** of goiabada cascão, eaten together. The salt and the acid against the dense sweetness. The cheese has to be plain — anything herbed or smoked fights the guava.
+**1 cm** of white cheese, **1 cm** of goiabada cascão, eaten together. The salt and the acid against the dense sweetness. The cheese has to be plain — anything herbed or smoked fights the guava.
 
-Goiabada cascão is the firm block, not the spoonable pot. It should be dense enough to slice without collapsing, dark red-brown, with a slightly grainy bite. Cut both the same thickness, serve at room temperature, and stop pretending it is a dessert — in Minas Gerais it is breakfast.
+Goiabada cascão is the firm block, not the spoonable pot: dense enough to slice without collapsing, dark red-brown, slightly grainy. Cut both the same thickness and serve at **18–20 °C**. In Minas Gerais this is breakfast, not dessert.
 
 ## 🌶 Make It Yours
 
 - **Herbed:** press chopped chives and parsley into the surface after unmoulding.
-- **Smoked:** swap 2 g of the salt for smoked salt; it reads as smoke on a fresh cheese.
-- **Oil-rubbed:** brush with olive oil and cracked pepper, keeps a day longer.
-- **Mini:** four small moulds instead of one; they drain in **2 h** and give you four servings.
-- **Grilled:** the acid-set version holds up on a dry pan, which the rennet version does not.
+- **Smoked:** swap 2 g of the salt for smoked salt.
+- **Oil-rubbed:** brush with olive oil and cracked pepper; keeps a day longer.
+- **Mini:** four small moulds instead of one; they drain in **2 h**.
+- **Grilled:** the acid-set version holds up on a dry pan, the rennet version does not.
 
 ## 🧊 Storage
 
-Wrap in paper or cling film, or keep in its own whey, in the fridge at **4 °C**.
+Wrap in paper or cling film, or keep it in its own whey, at **5 °C**.
 
-It is best on **day 1 and 2**, good on **day 3**, and sour and slippery by **day 5**. A **3% brine** — **30 g** of salt per **1 L** of water — buys you two more days.
+Best on **day 1 and 2**, good on **day 3**, sour and slippery by **day 5**. A **3% brine** — **30 g** of salt per **1 L** of water — buys two more days.
 
 > [!WARNING]
-> This is a high-moisture, unaged cheese made in a home kitchen, and it is the exact profile that food-safety advice is strict about. Eat it within **7 days**, keep it cold, and if you are pregnant, immunocompromised, or making it for someone who is, use pasteurised milk only and eat it fresher still. Do not freeze it — the ice crystals wreck the texture and you get a wet sponge.
+> This is a high-moisture, unaged cheese made in a home kitchen, and it is exactly the profile food-safety advice is strict about. Eat it within **7 days**, keep it at **5 °C**, and if you are pregnant, immunocompromised, or cooking for someone who is, use pasteurised milk only and eat it fresher still. Do not freeze it — the ice crystals wreck the texture and you get a wet sponge.
 
 ## 📝 What I Will Update After the First Batch
 
 - A real crumb photo, cut cold, next to a slice of goiabada.
-- The actual set time on Irish milk, and whether the **1 ml** dose was right.
-- Whether **500 g** of weight was too much — my guess is it will be.
-- A beginner-pace timing, with where I actually lost time.
-- The yield in grams, weighed, not estimated.
+- The set time at 38 °C on Irish milk, and whether **4.9 ml** of this rennet was right.
+- What the culture sachet actually says, once I can read the packet instead of the listing.
+- Whether a 4 L batch is worth making in this mould, or whether 7 L is the only size.
+- The weighed yield, not the estimated one.
 
 ## Where this comes from
 
-The method is standard fresh rennet-set cheesemaking, written up from home-dairy references and the instruction sheets that ship with liquid rennet; the doses were checked against three independent cheesemaking sources rather than copied from one. The Irish-milk adjustments — UHT, homogenisation, chlorinated water — are the part that took the reading. Prices were read off live amazon.ie listings on **8 December 2026** and will drift.
+The method, temperatures, cut size and salting schedule are Embrapa's *Tecnologia de Fabricação do Queijo Minas Frescal* (Comunicado Técnico 125, Embrapa Amazônia Oriental), scaled from 100 L to 7 L with its own per-litre constants. Kit specifications — 30 ml, 1:18 000, 215 IMCU — come from the amazon.ie listing; the 43 L coverage is my arithmetic from the technical dose, not the seller's claim. Mould dimensions are the listing's own measurements. Prices and stock were read off live listings on **8 December 2026** and will drift.
 
-The plan is the forcing function. The kit arrives in a week, and then there is a pot of Dublin milk with my name on it.
+The plan is the forcing function. The mould is on the counter, the rennet is in the fridge door, and there is a 7 L pot with my name on it.
 
 Have you made a fresh cheese at home — and did it set on the first try, or did you end up with warm milk and questions?
 
 ## 🖼️ Image credits
 
-- Cover: *Queijo Minas Frescal*, public domain, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Queijo_Minas_Frescal.JPG). Resized to 1200 px. It is a photograph of the real cheese from Brazil, not of my kitchen — I have not made this yet.
+- Cover: *Queijo Minas Frescal*, public domain, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Queijo_Minas_Frescal.JPG). Resized to 1200 px. It is the real cheese, from Brazil, not my kitchen — I have not made this yet.
 - Romeu e Julieta: *Queijo minas e goiabada* by Cataleirxs, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Queijo_minas_e_goiabada.jpg), licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized to 900 px, otherwise unedited.
